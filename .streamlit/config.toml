@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#62C3D9"                    # Teal - Necessidades Humanas Básicas
+backgroundColor = "#E8E5E0"                # Bege - background claro
+secondaryBackgroundColor = "#A0B8E4"       # Azul claro - sidebar
+textColor = "#333333"                      # Cinza escuro - textos
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+showSidebarNavigation = false               # Desativar auto-navegação (usando st.page_link manual)
+
+[logger]
+level = "info"
+
+[server]
+maxUploadSize = 200

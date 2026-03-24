@@ -25,6 +25,7 @@ wheels/
 
 # Streamlit
 .streamlit/
+!.streamlit/config.toml
 *.streamlit.app.py
 
 # IDE
